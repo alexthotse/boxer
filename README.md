@@ -53,3 +53,39 @@ CMD ["/app/a.out"]
 run  `box build -f Dockerfile`
 
 This will bring in libc interaces (as imports) and create the necessary FS state, thus declaritivey creating a ready-to-run Wasm binary.
+
+## Getting Started
+
+To get started with Boxer, you'll need to have Rust and Cargo installed. You can find instructions on how to install them on the [official Rust website](https://www.rust-lang.org/tools/install).
+
+Once you have Rust installed, you can build the `box` tool with the following commands:
+
+```bash
+git clone https://github.com/dphilla/boxer.git
+cd boxer/box
+cargo build
+```
+
+This will create the `box` executable in the `target/debug` directory. You can then use this executable to build your own Wasm Boxes.
+
+## Project Structure
+
+The Boxer repository is organized as follows:
+
+- `.github/`: Contains GitHub Actions workflows for CI/CD.
+- `box/`: The source code for the `box` command-line tool.
+- `boxer.dev/`: The source code for the project's website.
+- `examples/`: Example projects demonstrating how to use Boxer with different languages.
+- `README.md`: This file.
+- `CONTRIBUTING.md`: Guidelines for contributing to the project.
+- `AGENTS.md`: Instructions for AI agents working with the codebase.
+
+For more detailed information, please see the [`AGENTS.md`](AGENTS.md) file.
+
+## Contributing
+
+Contributions are welcome! Please see the [`CONTRIBUTING.md`](CONTRIBUTING.md) file for guidelines on how to contribute to the project.
+
+## License
+
+Boxer is licensed under the MIT License. See the [`LICENSE`](LICENSE) file for more information.
